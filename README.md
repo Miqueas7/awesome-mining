@@ -14,7 +14,7 @@ A curated list of open-source software for mining (the physical kind): mine plan
 
 Every tool here is open source, has a licence and has been updated in the last 18 months, except those under No longer maintained, at the end. Icons show the main language; the licence follows each description.
 
-Marks after the licence show what we found in the repository of each tool above No longer maintained: `tests` it has automated tests, `released` it has a numbered version, and `1 year+` its history goes back more than a year. A missing mark means we didn't find it, not that the tool falls short. If we've missed something, open a pull request with a link.
+Marks after the licence show what we found in the repository of each tool above No longer maintained: `tests` it has automated tests, `validated` its results are checked against a known answer, `released` it has a numbered version, and `1 year+` its history goes back more than a year. A missing mark means we didn't find it, not that the tool falls short. If we've missed something, open a pull request with a link.
 
 Curated by [XploraHub](https://xplorahub.com), open ground for exploration & mining technology. To search the list from Claude or ChatGPT, [connect XploraHub](https://xplorahub.com/connect?ref=github-awesome-mining).
 
@@ -50,7 +50,7 @@ Curated by [XploraHub](https://xplorahub.com), open ground for exploration & min
 
 ## Drill and blast
 
-- [blast-physics-js](https://github.com/brentbuffham/blast-physics-js) - <img src="assets/icons/javascript.svg" alt="JavaScript" height="16"> JavaScript library of blast engineering models for vibration prediction, damage, detonation timing, flyrock and muckpile movement. MIT. `tests` `released`
+- [blast-physics-js](https://github.com/brentbuffham/blast-physics-js) - <img src="assets/icons/javascript.svg" alt="JavaScript" height="16"> JavaScript library of blast engineering models for vibration prediction, damage, detonation timing, flyrock and muckpile movement. MIT. `tests` `validated` `released`
 - [EXPLOCAL](https://github.com/EnriquePH/EXPLOCAL) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Calculates the theoretical properties of commercial explosives, such as detonation velocity, energy and gas volume, from their composition. MIT. `released` `1 year+`
 - [NavDrill Quality](https://github.com/KennethKwabenaKenney/NavDrillQuality) - <img src="assets/icons/python.svg" alt="Python" height="16"> Desktop tool that converts underground drill navigation logs into mine coordinates and reports as-drilled hole accuracy for drill and blast QA/QC. MIT. `released`
 - [SlopeForge](https://github.com/tinuvael/SlopeForge) - <img src="assets/icons/python.svg" alt="Python" height="16"> Desktop application for tracking production and contour blasts, final-wall assessment and blast quality in open pits. GPL-3.0. `tests` `released`
@@ -69,29 +69,29 @@ Curated by [XploraHub](https://xplorahub.com), open ground for exploration & min
 
 ## Geotechnics and rock mechanics
 
-- [OGR Slip2D](https://github.com/samuelsl27/OGR-Slip2D) - <img src="assets/icons/python.svg" alt="Python" height="16"> Two-dimensional slope stability by seven limit-equilibrium methods, with finite-element seepage and probabilistic analysis. AGPL-3.0. `tests` `released`
-- [xslope](https://github.com/njones61/xslope) - <img src="assets/icons/python.svg" alt="Python" height="16"> Limit-equilibrium and finite-element slope stability, including jointed rock slopes, with finite-element seepage for embankments and dams. Apache-2.0. `tests` `released` `1 year+`
-- [PySlope](https://github.com/JesseBonanno/PySlope) - <img src="assets/icons/python.svg" alt="Python" height="16"> Slope stability by Bishop's method of slices, with plotting and search for the critical slip surface. MIT. `tests` `released` `1 year+`
+- [OGR Slip2D](https://github.com/samuelsl27/OGR-Slip2D) - <img src="assets/icons/python.svg" alt="Python" height="16"> Two-dimensional slope stability by seven limit-equilibrium methods, with finite-element seepage and probabilistic analysis. AGPL-3.0. `tests` `validated` `released`
+- [xslope](https://github.com/njones61/xslope) - <img src="assets/icons/python.svg" alt="Python" height="16"> Limit-equilibrium and finite-element slope stability, including jointed rock slopes, with finite-element seepage for embankments and dams. Apache-2.0. `tests` `validated` `released` `1 year+`
+- [PySlope](https://github.com/JesseBonanno/PySlope) - <img src="assets/icons/python.svg" alt="Python" height="16"> Slope stability by Bishop's method of slices, with plotting and search for the critical slip surface. MIT. `tests` `validated` `released` `1 year+`
 - [DSEPy](https://github.com/adririquelme/DSEPy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Python successor to the MATLAB tool DSE, for extracting, viewing and classifying rock mass discontinuities from point clouds. GPL-3.0. `tests` `released`
-- [MPM-Geomechanics](https://github.com/fabricix/MPM-Geomechanics) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Material point method code for large-deformation failure of soil and rock, with a mine slope failure example. MIT. `tests` `released` `1 year+`
+- [MPM-Geomechanics](https://github.com/fabricix/MPM-Geomechanics) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Material point method code for large-deformation failure of soil and rock, with a mine slope failure example. MIT. `tests` `validated` `released` `1 year+`
 - [Yade](https://gitlab.com/yade-dev/trunk) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Discrete element framework used for rock fracture, jointed rock masses and granular flow, scripted in Python. GPL-2.0. `tests` `released` `1 year+`
-- [geoeq](https://github.com/geoeq/geoeq) - <img src="assets/icons/python.svg" alt="Python" height="16"> Geotechnical functions for SPT and CPT interpretation, liquefaction, bearing capacity and slope stability, useful for tailings and foundation checks. Apache-2.0. `tests` `released`
+- [geoeq](https://github.com/geoeq/geoeq) - <img src="assets/icons/python.svg" alt="Python" height="16"> Geotechnical functions for SPT and CPT interpretation, liquefaction, bearing capacity and slope stability, useful for tailings and foundation checks. Apache-2.0. `tests` `validated` `released`
 - [GeoModel3D](https://github.com/kilickursat/GeoModel3D) - <img src="assets/icons/typescript.svg" alt="TypeScript" height="16"> Browser application that builds layered 3D ground models from borehole logs and cone penetration tests, with sections along an alignment and effective stress profiles. Apache-2.0. `tests` `released`
 
 ## Mine water and hydrogeology
 
-- [MODFLOW 6](https://github.com/MODFLOW-ORG/modflow6) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> USGS groundwater flow and transport model, the standard for pit dewatering and mine water inflow studies. CC0-1.0. `tests` `released` `1 year+`
+- [MODFLOW 6](https://github.com/MODFLOW-ORG/modflow6) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> USGS groundwater flow and transport model, the standard for pit dewatering and mine water inflow studies. CC0-1.0. `tests` `validated` `released` `1 year+`
 - [FloPy](https://github.com/modflowpy/flopy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Python package to build, run and post-process MODFLOW models. CC0-1.0. `tests` `released` `1 year+`
 - [PEST++](https://github.com/pestpp/pestpp) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Parameter estimation and uncertainty analysis for groundwater models, used to calibrate dewatering and closure predictions. CC0-1.0. `tests` `released` `1 year+`
-- [pyEMU](https://github.com/pypest/pyemu) - <img src="assets/icons/python.svg" alt="Python" height="16"> Python tools for PEST and PEST++ set-up, data-worth and uncertainty analysis. BSD-3-Clause. `tests` `released` `1 year+`
+- [pyEMU](https://github.com/pypest/pyemu) - <img src="assets/icons/python.svg" alt="Python" height="16"> Python tools for PEST and PEST++ set-up, data-worth and uncertainty analysis. BSD-3-Clause. `tests` `validated` `released` `1 year+`
 - [GLM](https://github.com/AquaticEcoDynamics/GLM) - <img src="assets/icons/c.svg" alt="C" height="16"> General Lake Model, a one-dimensional lake model coupled to AED water quality and used to forecast pit lake stratification and chemistry. GPL-3.0.
 
 ## Geochemistry of mine water
 
-- [PHREEQC](https://github.com/phreeqc-dev/phreeqc3) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> USGS aqueous geochemistry code for speciation, saturation indices, mixing and 1D reactive transport, the standard for acid mine drainage work. USGS user rights notice. `tests` `released` `1 year+`
+- [PHREEQC](https://github.com/phreeqc-dev/phreeqc3) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> USGS aqueous geochemistry code for speciation, saturation indices, mixing and 1D reactive transport, the standard for acid mine drainage work. USGS user rights notice. `tests` `validated` `released` `1 year+`
 - [PhreeqPython](https://github.com/Vitens/phreeqpython) - <img src="assets/icons/python.svg" alt="Python" height="16"> Object-oriented Python wrapper for PHREEQC for scripting speciation and treatment calculations. Apache-2.0. `tests` `released` `1 year+`
-- [MIN3P](https://github.com/kumayer/min3p) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> Reactive transport in variably saturated media, long used for sulfide oxidation in waste rock and tailings. MIT. `1 year+`
-- [mf6rtm](https://github.com/p-ortega/mf6rtm) - <img src="assets/icons/python.svg" alt="Python" height="16"> Couples MODFLOW 6 and PhreeqcRM for multicomponent reactive transport in groundwater. BSD-3-Clause. `tests` `released` `1 year+`
+- [MIN3P](https://github.com/kumayer/min3p) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> Reactive transport in variably saturated media, long used for sulfide oxidation in waste rock and tailings. MIT. `validated` `1 year+`
+- [mf6rtm](https://github.com/p-ortega/mf6rtm) - <img src="assets/icons/python.svg" alt="Python" height="16"> Couples MODFLOW 6 and PhreeqcRM for multicomponent reactive transport in groundwater. BSD-3-Clause. `tests` `validated` `released` `1 year+`
 - [Reaktoro](https://github.com/reaktoro/reaktoro) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Chemical equilibrium and kinetics library with Python bindings, used for mine water and leach solution chemistry. LGPL-2.1. `tests` `released` `1 year+`
 - [CrunchFlow](https://github.com/CISteefel/CrunchTope) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> Multicomponent reactive transport code from Lawrence Berkeley National Laboratory, applied to mineral weathering and acid drainage. BSD-3-Clause-LBNL. `released` `1 year+`
 
